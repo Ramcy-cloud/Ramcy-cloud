@@ -1,12 +1,12 @@
 {
  "login": "Ramcy-cloud",
  "contributions": {
-  "total": 468,
-  "commits": 72,
-  "prives": 362,
+  "total": 469,
+  "commits": 78,
+  "prives": 356,
   "pullRequests": 30,
   "issues": 0,
-  "depotsCrees": 4,
+  "depotsCrees": 5,
   "semaines": [
    {
     "firstDay": "2025-11-23",
@@ -2108,7 +2108,7 @@
      },
      {
       "date": "2026-11-25",
-      "contributionCount": 3,
+      "contributionCount": 4,
       "weekday": 3
      },
      {
@@ -2120,37 +2120,37 @@
    }
   ]
  },
- "depots": 14,
+ "depots": 5,
  "langages": [
   {
-   "nom": "Python",
-   "part": 34.7,
-   "couleur": "#3572A5"
-  },
-  {
-   "nom": "C#",
-   "part": 25.6,
-   "couleur": "#7355dd"
-  },
-  {
    "nom": "Jupyter Notebook",
-   "part": 13.5,
+   "part": 61.8,
    "couleur": "#DA5B0B"
   },
   {
-   "nom": "JavaScript",
-   "part": 9.9,
-   "couleur": "#f1e05a"
-  },
-  {
-   "nom": "ShaderLab",
-   "part": 6.2,
-   "couleur": "#222c37"
+   "nom": "Python",
+   "part": 20.4,
+   "couleur": "#3572A5"
   },
   {
    "nom": "TypeScript",
-   "part": 4.6,
+   "part": 13.7,
    "couleur": "#3178c6"
+  },
+  {
+   "nom": "JavaScript",
+   "part": 2.7,
+   "couleur": "#f1e05a"
+  },
+  {
+   "nom": "CSS",
+   "part": 1.2,
+   "couleur": "#663399"
+  },
+  {
+   "nom": "HTML",
+   "part": 0.1,
+   "couleur": "#e34c26"
   }
  ]
 }
