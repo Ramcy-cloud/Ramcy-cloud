@@ -79,6 +79,11 @@ def fetch(login):
     return payload["data"]["user"]
 
 
+# Langages volontairement exclus de la mesure : ils viennent des projets Unity
+# et VR, hors sujet pour un profil oriente Data et intelligence artificielle.
+LANGAGES_EXCLUS = {"C#", "ShaderLab", "HLSL", "ShaderLab++"}
+
+
 def top_languages(repos, limit=6):
     """Agrege les langages de tous les depots, sans conserver leurs noms."""
     totaux = {}
@@ -86,6 +91,8 @@ def top_languages(repos, limit=6):
     for repo in repos.get("nodes") or []:
         for edge in (repo.get("languages") or {}).get("edges") or []:
             nom = edge["node"]["name"]
+            if nom in LANGAGES_EXCLUS:
+                continue
             totaux[nom] = totaux.get(nom, 0) + edge["size"]
             couleurs[nom] = edge["node"]["color"] or "#8b949e"
     total = sum(totaux.values())
