@@ -23,7 +23,9 @@ Les dépôts privés sont présentés en détail, captures à l'appui, sur mon p
 
 ## Outils
 
-`Python` `pandas` `scikit-learn` `TensorFlow` `FastAPI` `TypeScript` `React` `Next.js` `Docker` `GitHub Actions` `Git`
+<p align="center"><img src="assets/stack.svg" width="820" alt="Repartition des langages"></p>
+
+Mesure faite sur mes dépôts, privés compris. Au quotidien également : FastAPI, scikit-learn, TensorFlow, pandas, Docker et GitHub Actions.
 
 ## Alternance
 
@@ -38,4 +40,4 @@ Le coût de formation est de 9 500 euros pour 402 heures, pris en charge en tota
 
 ---
 
-<p align="center"><sub>Les deux visuels ci-dessus sont des SVG générés depuis l'API GitHub et régénérés chaque jour. Code dans <code>scripts/</code>.</sub></p>
+<p align="center"><sub>Les visuels de cette page sont des SVG générés depuis l'API GitHub et régénérés chaque jour, portrait compris. Code dans <code>scripts/</code>.</sub></p>
