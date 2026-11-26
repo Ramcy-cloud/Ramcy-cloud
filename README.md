@@ -5,9 +5,13 @@
   Je construis des applications où un modèle est mis en production, mesuré et audité.
 </p>
 
+## Contributions
+
 <p align="center"><img src="assets/contributions.svg" width="820" alt="Graphe des contributions sur douze mois"></p>
 
-<p align="center"><img src="assets/whoami.svg" width="820" alt="Statistiques du profil"></p>
+## Profil en chiffres
+
+<p align="center"><img src="assets/whoami.svg" width="820" alt="Portrait et statistiques du profil"></p>
 
 ## Ce sur quoi je travaille
 

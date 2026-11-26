@@ -24,12 +24,21 @@ def esc(s):
     return str(s).replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
 
 
-def header(cmd):
-    return (
-        '<text x="%d" y="36" text-anchor="middle" font-family="%s" font-size="15" '
-        'font-weight="600" fill="%s">%s <tspan fill="%s">~</tspan> '
-        '<tspan fill="%s">$</tspan> %s</text>' % (W // 2, MONO, TEXT, esc(PROMPT), MUTED, ACCENT, esc(cmd))
-    )
+def assembler(hauteur, decalage, corps):
+    """Assemble le SVG.
+
+    Il n'y a plus de fausse ligne de terminal en haut de l'image : les titres
+    sont de vrais titres de section dans le README. Le decalage remonte donc le
+    contenu et raccourcit l'image d'autant.
+    """
+    h = hauteur - decalage
+    entete = [
+        '<svg xmlns="http://www.w3.org/2000/svg" width="%d" height="%d" viewBox="0 0 %d %d" role="img">'
+        % (W, h, W, h),
+        '<rect width="%d" height="%d" rx="10" fill="%s"/>' % (W, h, BG),
+        '<g transform="translate(0,-%d)">' % decalage,
+    ]
+    return "\n".join(entete + corps + ["</g>", "</svg>"])
 
 
 def fenetre(x, y, w, h, titre):
@@ -137,11 +146,7 @@ def build_contributions(data):
     top = max([c for _, c, _ in jours] or [1])
     cell, step, x0, y0 = 11, 14, 62, 76
     h = 215
-    parts = [
-        '<svg xmlns="http://www.w3.org/2000/svg" width="%d" height="%d" viewBox="0 0 %d %d" role="img">' % (W, h, W, h),
-        '<rect width="%d" height="%d" rx="10" fill="%s"/>' % (W, h, BG),
-        header("./contributions.sh"),
-    ]
+    parts = []
     vus = set()
     for i, week in enumerate(semaines):
         d = dt.date.fromisoformat(week["firstDay"])
@@ -170,8 +175,7 @@ def build_contributions(data):
         parts.append('<rect x="%d" y="186" width="11" height="11" rx="2" fill="%s"/>' % (lx + i * 15, col))
     parts.append('<text x="%d" y="196" font-family="%s" font-size="9" fill="%s">plus</text>'
                  % (lx + 5 * 15 + 4, MONO, MUTED))
-    parts.append("</svg>")
-    return "\n".join(parts)
+    return assembler(h, 40, parts)
 
 
 def teinte(niveau):
@@ -191,13 +195,9 @@ def build_whoami(data, portrait):
 
     h = 398
     py, ph = 56, 322
-    parts = [
-        '<svg xmlns="http://www.w3.org/2000/svg" width="%d" height="%d" viewBox="0 0 %d %d" role="img">' % (W, h, W, h),
-        '<rect width="%d" height="%d" rx="10" fill="%s"/>' % (W, h, BG),
-        header("whoami"),
-    ]
-    parts += fenetre(20, py, 330, ph, "portrait.sh")
-    parts += fenetre(366, py, 434, ph, "stats.sh")
+    parts = []
+    parts += fenetre(20, py, 330, ph, "portrait")
+    parts += fenetre(366, py, 434, ph, "statistiques")
 
     # portrait ASCII issu de la photo de profil
     if portrait:
@@ -255,8 +255,7 @@ def build_whoami(data, portrait):
                          'font-weight="700" fill="%s">%d</text>' % (x + larg // 2, base - hb - 4, MONO, ACCENT, valeur))
         parts.append('<text x="%d" y="%d" text-anchor="middle" font-family="%s" font-size="8" fill="%s">%s</text>'
                      % (x + larg // 2, base + 12, MONO, MUTED, esc(nom)))
-    parts.append("</svg>")
-    return "\n".join(parts)
+    return assembler(h, 34, parts)
 
 
 def build_stack(data):
@@ -268,12 +267,8 @@ def build_stack(data):
     pas = 32
     ph = (lignes_y + pas * len(langages) - 10) - py + 16
     h = py + ph + 20
-    parts = [
-        '<svg xmlns="http://www.w3.org/2000/svg" width="%d" height="%d" viewBox="0 0 %d %d" role="img">' % (W, h, W, h),
-        '<rect width="%d" height="%d" rx="10" fill="%s"/>' % (W, h, BG),
-        header("./stack.sh"),
-    ]
-    parts += fenetre(20, py, 780, ph, "langages.sh")
+    parts = []
+    parts += fenetre(20, py, 780, ph, "langages")
 
     # barre empilee facon GitHub
     bx, bw = 44, 732
@@ -295,8 +290,7 @@ def build_stack(data):
         parts.append('<rect x="340" y="%d" width="%d" height="8" rx="4" fill="%s"/>' % (y - 10, max(larg, 3), lang["couleur"]))
         parts.append('<text x="776" y="%d" text-anchor="end" font-family="%s" font-size="11" fill="%s">%s %%</text>'
                      % (y, MONO, MUTED, ("%.1f" % lang["part"]).replace(".", ",")))
-    parts.append("</svg>")
-    return "\n".join(parts)
+    return assembler(h, 34, parts)
 
 
 def main():

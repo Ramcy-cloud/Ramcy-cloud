@@ -1,17 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="820" height="398" viewBox="0 0 820 398" role="img">
-<rect width="820" height="398" rx="10" fill="#0d1117"/>
-<text x="410" y="36" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="600" fill="#e6edf3">ramcy@github <tspan fill="#7d8590">~</tspan> <tspan fill="#39d353">$</tspan> whoami</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="364" viewBox="0 0 820 364" role="img">
+<rect width="820" height="364" rx="10" fill="#0d1117"/>
+<g transform="translate(0,-34)">
 <rect x="20" y="56" width="330" height="322" rx="10" fill="#0b0f14" stroke="#30363d"/>
 <circle cx="44" cy="78" r="5" fill="#ff5f56"/>
 <circle cx="62" cy="78" r="5" fill="#ffbd2e"/>
 <circle cx="80" cy="78" r="5" fill="#27c93f"/>
-<text x="185" y="82" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" fill="#7d8590">portrait.sh</text>
+<text x="185" y="82" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" fill="#7d8590">portrait</text>
 <line x1="20" y1="98" x2="350" y2="98" stroke="#30363d"/>
 <rect x="366" y="56" width="434" height="322" rx="10" fill="#0b0f14" stroke="#30363d"/>
 <circle cx="390" cy="78" r="5" fill="#ff5f56"/>
 <circle cx="408" cy="78" r="5" fill="#ffbd2e"/>
 <circle cx="426" cy="78" r="5" fill="#27c93f"/>
-<text x="583" y="82" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" fill="#7d8590">stats.sh</text>
+<text x="583" y="82" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" fill="#7d8590">statistiques</text>
 <line x1="366" y1="98" x2="800" y2="98" stroke="#30363d"/>
 <text x="185" y="114" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9" xml:space="preserve"><tspan fill="#30363d"> </tspan><tspan fill="#30363d"> </tspan><tspan fill="#30363d"> </tspan><tspan fill="#30363d"> </tspan><tspan fill="#30363d"> </tspan><tspan fill="#30363d"> </tspan><tspan fill="#30363d"> </tspan><tspan fill="#30363d"> </tspan><tspan fill="#31373e"> </tspan><tspan fill="#32383f"> </tspan><tspan fill="#30363d"> </tspan><tspan fill="#30363d"> </tspan><tspan fill="#30363d"> </tspan><tspan fill="#30363d"> </tspan><tspan fill="#40464d"> </tspan><tspan fill="#595f66">,</tspan><tspan fill="#797f86">;</tspan><tspan fill="#91989e">i</tspan><tspan fill="#a0a7ad">l</tspan><tspan fill="#aeb5bb">w</tspan><tspan fill="#b9c0c6">W</tspan><tspan fill="#c3c9d0">W</tspan><tspan fill="#d0d7dd">#</tspan><tspan fill="#d8dfe5">@</tspan><tspan fill="#d3dae0">#</tspan><tspan fill="#bfc6cc">W</tspan><tspan fill="#a8afb5">w</tspan><tspan fill="#8d949a">i</tspan><tspan fill="#7d848a">;</tspan><tspan fill="#737980">;</tspan><tspan fill="#585e65">,</tspan><tspan fill="#434a50">.</tspan><tspan fill="#30363d"> </tspan><tspan fill="#30363d"> </tspan><tspan fill="#30363d"> </tspan><tspan fill="#30363d"> </tspan><tspan fill="#32383f"> </tspan><tspan fill="#32383f"> </tspan><tspan fill="#30363d"> </tspan><tspan fill="#30363d"> </tspan><tspan fill="#30363d"> </tspan><tspan fill="#30363d"> </tspan><tspan fill="#30363d"> </tspan><tspan fill="#30363d"> </tspan><tspan fill="#30363d"> </tspan><tspan fill="#30363d"> </tspan></text>
 <text x="185" y="124" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9" xml:space="preserve"><tspan fill="#30363d"> </tspan><tspan fill="#30363d"> </tspan><tspan fill="#30363d"> </tspan><tspan fill="#30363d"> </tspan><tspan fill="#30363d"> </tspan><tspan fill="#30363d"> </tspan><tspan fill="#31373e"> </tspan><tspan fill="#31373e"> </tspan><tspan fill="#30363d"> </tspan><tspan fill="#30363d"> </tspan><tspan fill="#373d44"> </tspan><tspan fill="#61686e">:</tspan><tspan fill="#949ba1">l</tspan><tspan fill="#bdc4ca">W</tspan><tspan fill="#d7dee4">@</tspan><tspan fill="#e6edf3">@</tspan><tspan fill="#e6edf3">@</tspan><tspan fill="#e0e7ed">@</tspan><tspan fill="#d9e0e6">@</tspan><tspan fill="#cbd2d8">#</tspan><tspan fill="#c4cbd1">W</tspan><tspan fill="#bfc6cc">W</tspan><tspan fill="#b9c0c6">W</tspan><tspan fill="#b6bcc3">W</tspan><tspan fill="#c4cbd1">W</tspan><tspan fill="#d7dee4">@</tspan><tspan fill="#d4dbe1">#</tspan><tspan fill="#cfd6dc">#</tspan><tspan fill="#ced5db">#</tspan><tspan fill="#bfc6cc">W</tspan><tspan fill="#bfc6cc">W</tspan><tspan fill="#b6bcc3">W</tspan><tspan fill="#a7aeb4">w</tspan><tspan fill="#8e959b">i</tspan><tspan fill="#62686f">:</tspan><tspan fill="#3c4249"> </tspan><tspan fill="#30363d"> </tspan><tspan fill="#30363d"> </tspan><tspan fill="#30363d"> </tspan><tspan fill="#32383f"> </tspan><tspan fill="#30363d"> </tspan><tspan fill="#30363d"> </tspan><tspan fill="#30363d"> </tspan><tspan fill="#30363d"> </tspan><tspan fill="#30363d"> </tspan><tspan fill="#30363d"> </tspan></text>
@@ -82,4 +82,5 @@
 <text x="731" y="364" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="8" fill="#7d8590">oct</text>
 <rect x="753" y="311" width="22" height="41" rx="2" fill="#1f6f3f"/>
 <text x="764" y="364" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="8" fill="#7d8590">nov</text>
+</g>
 </svg>
