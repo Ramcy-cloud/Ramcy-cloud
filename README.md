@@ -35,8 +35,6 @@ Mesure faite sur mes dépôts, privés compris. Au quotidien également : FastAP
 
 Je cherche une alternance en **Data Science et intelligence artificielle**, de **12 mois**, du **1er septembre 2027 au 31 août 2028**, en contrat de professionnalisation. Elle correspond à ma 5e année d'école d'ingénieur.
 
-Le coût de formation est de 9 500 euros pour 402 heures, pris en charge en totalité ou en partie par l'OPCO de l'entreprise.
-
 ## Me contacter
 
 - Portfolio : [fomramcy.com](https://fomramcy.com)
