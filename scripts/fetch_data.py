@@ -115,12 +115,12 @@ def download_avatar(url):
     return len(contenu)
 
 
-def previous_total():
-    """Total deja publie, pour detecter un jeton qui a perdu l'acces aux depots prives."""
+def precedent():
+    """Donnees deja publiees, pour detecter un jeton myope."""
     try:
         with open(DEST, encoding="utf-8") as fh:
-            return json.load(fh)["contributions"]["total"]
-    except (OSError, KeyError, ValueError):
+            return json.load(fh)
+    except (OSError, ValueError):
         return None
 
 
@@ -131,7 +131,8 @@ def main():
     cal = cc["contributionCalendar"]
     total = cal["totalContributions"]
 
-    ancien = previous_total()
+    avant = precedent() or {}
+    ancien = (avant.get("contributions") or {}).get("total")
     if ancien and total < ancien * 0.7 and os.environ.get("FORCE") != "1":
         raise SystemExit(
             "Abandon : %d contributions contre %d precedemment, soit une chute de plus de "
@@ -153,6 +154,16 @@ def main():
         "depots": brut["repositories"]["totalCount"],
         "langages": top_languages(brut["repositories"]),
     }
+
+    # Le GITHUB_TOKEN des Actions ne voit que les depots publics : il compte 5 depots
+    # la ou le compte en a 14, et mesure les langages sur ce seul echantillon.
+    # Dans ce cas on conserve les valeurs precedentes plutot que de les degrader.
+    depots_avant = avant.get("depots")
+    if depots_avant and data["depots"] < depots_avant * 0.7 and os.environ.get("FORCE") != "1":
+        print("attention: %d depots vus contre %d precedemment, jeton sans acces aux depots "
+              "prives. Depots et langages conserves tels quels." % (data["depots"], depots_avant))
+        data["depots"] = depots_avant
+        data["langages"] = avant.get("langages") or data["langages"]
     with open(DEST, "w", encoding="utf-8") as fh:
         json.dump(data, fh, ensure_ascii=False, indent=1)
 
