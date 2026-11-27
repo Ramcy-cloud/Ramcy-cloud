@@ -81,7 +81,9 @@ def fetch(login):
 
 # Langages volontairement exclus de la mesure : ils viennent des projets Unity
 # et VR, hors sujet pour un profil oriente Data et intelligence artificielle.
-LANGAGES_EXCLUS = {"C#", "ShaderLab", "HLSL", "ShaderLab++"}
+# "Wolfram Language" vient du meme depot Unity, ou GitHub Linguist etiquette a
+# tort des fichiers du projet : aucune ligne de Wolfram n'a jamais ete ecrite.
+LANGAGES_EXCLUS = {"C#", "ShaderLab", "HLSL", "ShaderLab++", "Wolfram Language"}
 
 
 def top_languages(repos, limit=6):
