@@ -1,10 +1,10 @@
 {
  "login": "Ramcy-cloud",
  "contributions": {
-  "total": 606,
-  "commits": 89,
-  "prives": 469,
-  "pullRequests": 32,
+  "total": 627,
+  "commits": 92,
+  "prives": 486,
+  "pullRequests": 33,
   "issues": 11,
   "depotsCrees": 5,
   "semaines": [
@@ -2073,12 +2073,12 @@
      },
      {
       "date": "2026-11-26",
-      "contributionCount": 55,
+      "contributionCount": 59,
       "weekday": 4
      },
      {
       "date": "2026-11-27",
-      "contributionCount": 22,
+      "contributionCount": 24,
       "weekday": 5
      },
      {
@@ -2108,18 +2108,23 @@
      },
      {
       "date": "2026-12-02",
-      "contributionCount": 53,
+      "contributionCount": 54,
       "weekday": 3
      },
      {
       "date": "2026-12-03",
-      "contributionCount": 18,
+      "contributionCount": 22,
       "weekday": 4
      },
      {
       "date": "2026-12-04",
       "contributionCount": 0,
       "weekday": 5
+     },
+     {
+      "date": "2026-12-05",
+      "contributionCount": 10,
+      "weekday": 6
      }
     ]
    }
@@ -2129,17 +2134,17 @@
  "langages": [
   {
    "nom": "Python",
-   "part": 48.9,
+   "part": 50.2,
    "couleur": "#3572A5"
   },
   {
    "nom": "Jupyter Notebook",
-   "part": 17.4,
+   "part": 16.7,
    "couleur": "#DA5B0B"
   },
   {
    "nom": "TypeScript",
-   "part": 17.1,
+   "part": 16.5,
    "couleur": "#3178c6"
   },
   {
@@ -2149,7 +2154,7 @@
   },
   {
    "nom": "CSS",
-   "part": 2.4,
+   "part": 2.5,
    "couleur": "#663399"
   },
   {

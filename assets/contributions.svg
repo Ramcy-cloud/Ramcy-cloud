@@ -503,8 +503,9 @@
 <rect x="790" y="118" width="11" height="11" rx="2" fill="#39d353"/>
 <rect x="790" y="132" width="11" height="11" rx="2" fill="#26a641"/>
 <rect x="790" y="146" width="11" height="11" rx="2" fill="#161b22"/>
+<rect x="790" y="160" width="11" height="11" rx="2" fill="#006d32"/>
 </g>
-<text x="62" y="196" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#e6edf3"><tspan font-weight="700">606</tspan><tspan fill="#7d8590"> contributions sur les douze derniers mois</tspan></text>
+<text x="62" y="196" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#e6edf3"><tspan font-weight="700">627</tspan><tspan fill="#7d8590"> contributions sur les douze derniers mois</tspan></text>
 <text x="713" y="196" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9" fill="#7d8590">moins</text>
 <rect x="721" y="186" width="11" height="11" rx="2" fill="#161b22"/>
 <rect x="736" y="186" width="11" height="11" rx="2" fill="#0e4429"/>
