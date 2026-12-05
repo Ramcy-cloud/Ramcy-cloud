@@ -19,17 +19,61 @@ MOIS = ["jan", "fév", "mar", "avr", "mai", "juin", "juil", "août", "sep", "oct
 PROMPT = "ramcy@github"
 W = 820
 
+# --- Animation du calendrier de contributions --------------------------------
+# Revelation progressive, de la semaine la plus ancienne a la plus recente.
+#
+#   ANIM_BALAYAGE : temps entre le depart de la premiere colonne et celui de la
+#                   derniere, donc la duree du balayage percu.
+#   ANIM_FONDU    : duree du fondu d'une seule colonne.
+#
+# Le rapport des deux fixe la largeur du bord doux, en colonnes :
+#   bord = ANIM_FONDU / (ANIM_BALAYAGE / nombre de colonnes)
+# soit ici une dizaine de colonnes sur les 53, ce qui donne une frontiere
+# degradee plutot qu'un trait net qui avance.
+ANIM_BALAYAGE = 1.4
+ANIM_FONDU = 0.3
+
+# CSS seulement, et aucun script : GitHub sert le SVG dans une balise <img>,
+# contexte ou les animations declaratives jouent mais ou le JavaScript est
+# ignore. Un moteur de rendu statique (librsvg, resvg) ignore la propriete
+# « animation » et affiche donc le calendrier complet, ce qui est le bon repli.
+#
+# Portee reelle du bloc prefers-reduced-motion, verifiee et non supposee : la
+# regle est juste, et elle s'applique quand le SVG est en ligne dans un
+# document. Mais Chrome ne transmet pas la preference systeme a un SVG charge
+# via <img>, qui est precisement le cas de GitHub : mesure faite avec la
+# preference active, l'animation jouait quand meme. La regle est conservee
+# parce qu'elle ne coute rien et qu'elle sera honoree par tout moteur qui
+# propage la preference, mais elle ne garantit rien sur GitHub dans Chrome.
+# Ne pas la presenter comme une garantie ailleurs dans le depot.
+STYLE_CALENDRIER = """<style>
+@keyframes cal-apparition {
+  from { opacity: 0 }
+  to   { opacity: 1 }
+}
+.cal-rev { animation: cal-apparition %ss ease-out both; }
+/* Reduction des animations demandee au niveau du systeme : plus de balayage,
+   tout est affiche d'emblee. */
+@media (prefers-reduced-motion: reduce) {
+  .cal-rev { animation: none; opacity: 1; }
+}
+</style>""" % ANIM_FONDU
+
 
 def esc(s):
     return str(s).replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
 
 
-def assembler(hauteur, decalage, corps):
+def assembler(hauteur, decalage, corps, style=None):
     """Assemble le SVG.
 
     Il n'y a plus de fausse ligne de terminal en haut de l'image : les titres
     sont de vrais titres de section dans le README. Le decalage remonte donc le
     contenu et raccourcit l'image d'autant.
+
+    `style` est insere juste apres la balise ouvrante, avant le fond : une
+    feuille de style SVG s'applique a tout le document quelle que soit sa
+    position, mais la mettre en tete la rend lisible sans derouler l'image.
     """
     h = hauteur - decalage
     entete = [
@@ -38,6 +82,8 @@ def assembler(hauteur, decalage, corps):
         '<rect width="%d" height="%d" rx="10" fill="%s"/>' % (W, h, BG),
         '<g transform="translate(0,-%d)">' % decalage,
     ]
+    if style:
+        entete.insert(1, style)
     return "\n".join(entete + corps + ["</g>", "</svg>"])
 
 
@@ -148,22 +194,43 @@ def build_contributions(data):
     h = 215
     parts = []
     vus = set()
+    # Le balayage est reparti sur les colonnes reellement presentes : une annee
+    # a 52 ou 53 semaines selon le decoupage, et la derniere colonne doit
+    # toujours finir a ANIM_BALAYAGE, pas a une date approximative.
+    derniere = max(len(semaines) - 1, 1)
+
+    def delai(i):
+        """Retard de la colonne i, pour que le balayage parte de la gauche."""
+        return ANIM_BALAYAGE * i / derniere
+
     for i, week in enumerate(semaines):
         d = dt.date.fromisoformat(week["firstDay"])
         if d.day <= 7 and d.month not in vus:
             vus.add(d.month)
-            parts.append('<text x="%d" y="66" font-family="%s" font-size="9" fill="%s">%s</text>'
-                         % (x0 + i * step, MONO, MUTED, MOIS[d.month - 1]))
+            # Le nom du mois suit sa colonne : sans cela les douze etiquettes
+            # seraient la avant les cases qu'elles designent.
+            parts.append('<text class="cal-rev" style="animation-delay:%.3fs" x="%d" y="66" '
+                         'font-family="%s" font-size="9" fill="%s">%s</text>'
+                         % (delai(i), x0 + i * step, MONO, MUTED, MOIS[d.month - 1]))
     for row, nom in ((1, "lun"), (3, "mer"), (5, "ven")):
         parts.append('<text x="%d" y="%d" text-anchor="end" font-family="%s" font-size="9" fill="%s">%s</text>'
                      % (x0 - 8, y0 + row * step + 9, MONO, MUTED, nom))
     presents = set(d.isoformat() for d, _, _ in jours)
     for i, week in enumerate(semaines):
+        cases = []
         for d in week["contributionDays"]:
             if d["date"] in presents:
-                parts.append('<rect x="%d" y="%d" width="%d" height="%d" rx="2" fill="%s"/>'
+                cases.append('<rect x="%d" y="%d" width="%d" height="%d" rx="2" fill="%s"/>'
                              % (x0 + i * step, y0 + d["weekday"] * step, cell, cell,
                                 LEVELS[level(d["contributionCount"], top)]))
+        if cases:
+            # Un groupe par semaine plutot qu'un style par case : un retard
+            # par colonne au lieu d'un par case, et surtout les sept jours
+            # d'une colonne apparaissent ensemble, ce qui est le mouvement
+            # voulu.
+            parts.append('<g class="cal-rev" style="animation-delay:%.3fs">' % delai(i))
+            parts.extend(cases)
+            parts.append("</g>")
     parts.append('<text x="%d" y="196" font-family="%s" font-size="12" fill="%s">'
                  '<tspan font-weight="700">%s</tspan>'
                  '<tspan fill="%s"> contributions sur les douze derniers mois</tspan></text>'
@@ -175,7 +242,7 @@ def build_contributions(data):
         parts.append('<rect x="%d" y="186" width="11" height="11" rx="2" fill="%s"/>' % (lx + i * 15, col))
     parts.append('<text x="%d" y="196" font-family="%s" font-size="9" fill="%s">plus</text>'
                  % (lx + 5 * 15 + 4, MONO, MUTED))
-    return assembler(h, 40, parts)
+    return assembler(h, 40, parts, STYLE_CALENDRIER)
 
 
 def teinte(niveau):
@@ -305,7 +372,12 @@ def main():
         ("stack.svg", build_stack(data)),
     )
     for nom, svg in sorties:
-        with open(os.path.join(ASSETS, nom), "w", encoding="utf-8") as fh:
+        # newline impose : sans lui, Python traduit les sauts de ligne en
+        # CRLF sous Windows. Les fichiers etant produits par la CI sous Linux,
+        # une regeneration locale les reecrivait entierement et noyait la vraie
+        # modification dans un diff de plusieurs centaines de lignes.
+        with open(os.path.join(ASSETS, nom), "w", encoding="utf-8",
+                  newline="\n") as fh:
             fh.write(svg)
         print("ecrit:", nom, len(svg), "octets")
 
