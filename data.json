@@ -1,53 +1,13 @@
 {
  "login": "Ramcy-cloud",
  "contributions": {
-  "total": 627,
+  "total": 631,
   "commits": 92,
-  "prives": 486,
+  "prives": 490,
   "pullRequests": 33,
   "issues": 11,
   "depotsCrees": 5,
   "semaines": [
-   {
-    "firstDay": "2025-11-30",
-    "contributionDays": [
-     {
-      "date": "2025-11-30",
-      "contributionCount": 0,
-      "weekday": 0
-     },
-     {
-      "date": "2025-12-01",
-      "contributionCount": 0,
-      "weekday": 1
-     },
-     {
-      "date": "2025-12-02",
-      "contributionCount": 0,
-      "weekday": 2
-     },
-     {
-      "date": "2025-12-03",
-      "contributionCount": 0,
-      "weekday": 3
-     },
-     {
-      "date": "2025-12-04",
-      "contributionCount": 0,
-      "weekday": 4
-     },
-     {
-      "date": "2025-12-05",
-      "contributionCount": 0,
-      "weekday": 5
-     },
-     {
-      "date": "2025-12-06",
-      "contributionCount": 0,
-      "weekday": 6
-     }
-    ]
-   },
    {
     "firstDay": "2025-12-07",
     "contributionDays": [
@@ -2113,7 +2073,7 @@
      },
      {
       "date": "2026-12-03",
-      "contributionCount": 22,
+      "contributionCount": 24,
       "weekday": 4
      },
      {
@@ -2123,8 +2083,18 @@
      },
      {
       "date": "2026-12-05",
-      "contributionCount": 10,
+      "contributionCount": 12,
       "weekday": 6
+     }
+    ]
+   },
+   {
+    "firstDay": "2026-12-06",
+    "contributionDays": [
+     {
+      "date": "2026-12-06",
+      "contributionCount": 0,
+      "weekday": 0
      }
     ]
    }
@@ -2134,7 +2104,7 @@
  "langages": [
   {
    "nom": "Python",
-   "part": 50.2,
+   "part": 50.4,
    "couleur": "#3572A5"
   },
   {
