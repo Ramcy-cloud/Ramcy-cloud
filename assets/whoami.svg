@@ -54,7 +54,7 @@
 <text x="390" y="246" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="22" font-weight="700" fill="#e6edf3">14<tspan font-size="9" font-weight="400" fill="#7d8590"> </tspan></text>
 <text x="390" y="260" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="8.5" fill="#7d8590">publics et privés confondus</text>
 <text x="600" y="224" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9" fill="#7d8590" letter-spacing="1">moyenne</text>
-<text x="600" y="246" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="22" font-weight="700" fill="#e6edf3">12,1<tspan font-size="9" font-weight="400" fill="#7d8590"> / sem.</tspan></text>
+<text x="600" y="246" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="22" font-weight="700" fill="#e6edf3">12,0<tspan font-size="9" font-weight="400" fill="#7d8590"> / sem.</tspan></text>
 <text x="600" y="260" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="8.5" fill="#7d8590">contributions par semaine</text>
 <text x="390" y="288" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9" fill="#7d8590" letter-spacing="1">contributions par mois</text>
 <rect x="390" y="350" width="22" height="2" rx="2" fill="#1f6f3f"/>
