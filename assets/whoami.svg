@@ -45,16 +45,16 @@
 <text x="600" y="138" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="22" font-weight="700" fill="#e6edf3">8<tspan font-size="9" font-weight="400" fill="#7d8590"> jours</tspan></text>
 <text x="600" y="152" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="8.5" fill="#7d8590">6 oct 2026 à 13 oct 2026</text>
 <text x="390" y="170" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9" fill="#7d8590" letter-spacing="1">contributions</text>
-<text x="390" y="192" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="22" font-weight="700" fill="#e6edf3">690<tspan font-size="9" font-weight="400" fill="#7d8590"> </tspan></text>
+<text x="390" y="192" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="22" font-weight="700" fill="#e6edf3">704<tspan font-size="9" font-weight="400" fill="#7d8590"> </tspan></text>
 <text x="390" y="206" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="8.5" fill="#7d8590">sur les douze derniers mois</text>
 <text x="600" y="170" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9" fill="#7d8590" letter-spacing="1">pull requests</text>
-<text x="600" y="192" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="22" font-weight="700" fill="#e6edf3">36<tspan font-size="9" font-weight="400" fill="#7d8590"> </tspan></text>
+<text x="600" y="192" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="22" font-weight="700" fill="#e6edf3">39<tspan font-size="9" font-weight="400" fill="#7d8590"> </tspan></text>
 <text x="600" y="206" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="8.5" fill="#7d8590">ouvertes sur douze mois</text>
 <text x="390" y="224" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9" fill="#7d8590" letter-spacing="1">dépôts</text>
 <text x="390" y="246" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="22" font-weight="700" fill="#e6edf3">14<tspan font-size="9" font-weight="400" fill="#7d8590"> </tspan></text>
 <text x="390" y="260" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="8.5" fill="#7d8590">publics et privés confondus</text>
 <text x="600" y="224" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9" fill="#7d8590" letter-spacing="1">moyenne</text>
-<text x="600" y="246" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="22" font-weight="700" fill="#e6edf3">13,1<tspan font-size="9" font-weight="400" fill="#7d8590"> / sem.</tspan></text>
+<text x="600" y="246" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="22" font-weight="700" fill="#e6edf3">13,3<tspan font-size="9" font-weight="400" fill="#7d8590"> / sem.</tspan></text>
 <text x="600" y="260" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="8.5" fill="#7d8590">contributions par semaine</text>
 <text x="390" y="288" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9" fill="#7d8590" letter-spacing="1">contributions par mois</text>
 <rect x="390" y="350" width="22" height="2" rx="2" fill="#1f6f3f"/>
@@ -80,7 +80,7 @@
 <rect x="720" y="302" width="22" height="50" rx="2" fill="#39d353"/>
 <text x="731" y="298" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="8" font-weight="700" fill="#39d353">236</text>
 <text x="731" y="364" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="8" fill="#7d8590">nov</text>
-<rect x="753" y="321" width="22" height="31" rx="2" fill="#1f6f3f"/>
+<rect x="753" y="318" width="22" height="34" rx="2" fill="#1f6f3f"/>
 <text x="764" y="364" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="8" fill="#7d8590">déc</text>
 </g>
 </svg>
