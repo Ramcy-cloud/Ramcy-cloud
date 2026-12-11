@@ -3,6 +3,7 @@
 data.json est versionne et destine a devenir public : il ne contient que des
 agregats. Aucun nom de depot n'est demande ni stocke.
 """
+import datetime as dt
 import json
 import os
 import shutil
@@ -144,6 +145,13 @@ def main():
 
     data = {
         "login": brut["login"],
+        # Jour de la lecture de l'API (UTC), affiche dans le pied de page du
+        # README par scripts/maj_readme.py. Un agregat de plus, aucun nom de
+        # depot. Date au jour et non a la seconde : un horodatage complet
+        # changerait a chaque execution et ferait commiter le bot meme sans
+        # rien de neuf, alors que data.json est deja identique d'une
+        # execution a l'autre le meme jour.
+        "mesure": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%d"),
         "contributions": {
             "total": total,
             "commits": cc["totalCommitContributions"],

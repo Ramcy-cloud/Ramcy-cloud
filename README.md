@@ -37,9 +37,9 @@ Je cherche une alternance en **Data Science et intelligence artificielle**, de *
 
 ## Me contacter
 
-- Portfolio : [fomramcy.com](https://fomramcy.com)
+- Portfolio : [fomramcy.vercel.app](https://fomramcy.vercel.app/)
 - GitHub : [@Ramcy-cloud](https://github.com/Ramcy-cloud)
 
 ---
 
-<p align="center"><sub>Les visuels de cette page sont des SVG générés depuis l'API GitHub et régénérés chaque jour, portrait compris. Code dans <code>scripts/</code>.</sub></p>
+<p align="center"><sub>Les visuels de cette page sont des SVG générés depuis l'API GitHub, portrait compris, et rafraîchis automatiquement. Code dans <code>scripts/</code>.<br><!-- mesure:debut -->Dernière mesure le 4 décembre 2026.<!-- mesure:fin --></sub></p>
