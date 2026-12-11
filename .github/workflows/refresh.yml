@@ -20,9 +20,9 @@ jobs:
   refresh:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
 
@@ -32,7 +32,11 @@ jobs:
           # PROFILE_TOKEN est un secret facultatif, utilise en priorite s'il existe.
           PROFILE_TOKEN: ${{ secrets.PROFILE_TOKEN }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python scripts/fetch_data.py ${{ github.repository_owner }}
+          # Le login passe par l'environnement et jamais par une interpolation
+          # dans le script : une valeur contenant des metacaracteres du shell ne
+          # doit pas pouvoir s'executer. Meme regle que dans ci-templates.
+          OWNER: ${{ github.repository_owner }}
+        run: python scripts/fetch_data.py "$OWNER"
 
       - name: Convertir la photo de profil en ASCII
         run: |
