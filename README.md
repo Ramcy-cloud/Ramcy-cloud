@@ -20,7 +20,7 @@
 | **Auditeur de fiabilité LLM** *(dépôt privé)* | Mesure la fiabilité des réponses d'un modèle de langage et produit un rapport traçable | Python, FastAPI, évaluation automatisée |
 | **SmartLabel-Mini** *(dépôt privé)* | Application fullstack qui intègre un modèle NLP de classification dans un parcours utilisateur complet | React, FastAPI, scikit-learn |
 | [**Maturité digitale INSEE**](https://github.com/Ramcy-cloud/projet-maturite-digitale) | Analyse de la maturité digitale des entreprises à partir des données INSEE 2023 | Python, pandas, Jupyter |
-| **RAG Flow** *(dépôt privé)* | Assistant de questions-réponses sur documents, exécuté entièrement en local | Ollama, ChromaDB, Gradio |
+| **RAG Flow** *(dépôt privé)* | Assistant de questions-réponses sur documents, exécuté entièrement en local | React, FastAPI, Ollama, ChromaDB, Docker |
 | [**ci-templates**](https://github.com/Ramcy-cloud/ci-templates) | Workflows GitHub Actions réutilisables, partagés par tous mes projets | GitHub Actions |
 
 Les dépôts privés sont présentés en détail, captures à l'appui, sur mon portfolio.
