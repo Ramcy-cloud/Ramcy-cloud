@@ -77,7 +77,13 @@ def fetch(login):
     payload = _via_token(login, token) if token else _via_gh(login)
     if "errors" in payload:
         raise RuntimeError(json.dumps(payload["errors"]))
-    return payload["data"]["user"]
+    # Pour un login inexistant, l'API GraphQL renvoie data.user = null sans
+    # entree "errors" : sans ce test l'appelant recoit None et echoue plus loin
+    # sur un TypeError opaque.
+    user = payload["data"]["user"]
+    if user is None:
+        raise RuntimeError("Compte GitHub introuvable : %r" % (login,))
+    return user
 
 
 # Langages volontairement exclus de la mesure : ils viennent des projets Unity
