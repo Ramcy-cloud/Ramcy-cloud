@@ -1,6 +1,6 @@
 {
  "login": "Ramcy-cloud",
- "mesure": "2026-12-12",
+ "mesure": "2026-12-13",
  "contributions": {
   "total": 750,
   "commits": 101,
@@ -9,46 +9,6 @@
   "issues": 13,
   "depotsCrees": 5,
   "semaines": [
-   {
-    "firstDay": "2025-12-07",
-    "contributionDays": [
-     {
-      "date": "2025-12-07",
-      "contributionCount": 0,
-      "weekday": 0
-     },
-     {
-      "date": "2025-12-08",
-      "contributionCount": 0,
-      "weekday": 1
-     },
-     {
-      "date": "2025-12-09",
-      "contributionCount": 0,
-      "weekday": 2
-     },
-     {
-      "date": "2025-12-10",
-      "contributionCount": 0,
-      "weekday": 3
-     },
-     {
-      "date": "2025-12-11",
-      "contributionCount": 0,
-      "weekday": 4
-     },
-     {
-      "date": "2025-12-12",
-      "contributionCount": 0,
-      "weekday": 5
-     },
-     {
-      "date": "2025-12-13",
-      "contributionCount": 0,
-      "weekday": 6
-     }
-    ]
-   },
    {
     "firstDay": "2025-12-14",
     "contributionDays": [
@@ -2126,6 +2086,16 @@
       "date": "2026-12-12",
       "contributionCount": 0,
       "weekday": 6
+     }
+    ]
+   },
+   {
+    "firstDay": "2026-12-13",
+    "contributionDays": [
+     {
+      "date": "2026-12-13",
+      "contributionCount": 0,
+      "weekday": 0
      }
     ]
    }
