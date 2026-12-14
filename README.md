@@ -42,4 +42,4 @@ Je cherche une alternance en **Data Science et intelligence artificielle**, de *
 
 ---
 
-<p align="center"><sub>Les visuels de cette page sont des SVG générés depuis l'API GitHub, portrait compris, et rafraîchis automatiquement. Code dans <code>scripts/</code>.<br><!-- mesure:debut -->Dernière mesure le 13 décembre 2026.<!-- mesure:fin --></sub></p>
+<p align="center"><sub>Les visuels de cette page sont des SVG générés depuis l'API GitHub, portrait compris, et rafraîchis automatiquement. Code dans <code>scripts/</code>.<br><!-- mesure:debut -->Dernière mesure le 14 décembre 2026.<!-- mesure:fin --></sub></p>
