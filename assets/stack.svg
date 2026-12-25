@@ -7,22 +7,22 @@
 <circle cx="80" cy="78" r="5" fill="#27c93f"/>
 <text x="410" y="82" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" fill="#7d8590">langages</text>
 <line x1="20" y1="98" x2="800" y2="98" stroke="#30363d"/>
-<rect x="44.0" y="114" width="408.7" height="10" fill="#3572A5"/>
-<rect x="452.7" y="114" width="110.5" height="10" fill="#3178c6"/>
-<rect x="563.2" y="114" width="102.4" height="10" fill="#DA5B0B"/>
-<rect x="665.5" y="114" width="87.6" height="10" fill="#f1e05a"/>
+<rect x="44.0" y="114" width="407.2" height="10" fill="#3572A5"/>
+<rect x="451.2" y="114" width="112.7" height="10" fill="#3178c6"/>
+<rect x="563.9" y="114" width="102.4" height="10" fill="#DA5B0B"/>
+<rect x="666.3" y="114" width="86.9" height="10" fill="#f1e05a"/>
 <rect x="753.2" y="114" width="16.2" height="10" fill="#663399"/>
 <rect x="769.4" y="114" width="6.6" height="10" fill="#e34c26"/>
 <circle cx="50" cy="146" r="5" fill="#3572A5"/>
 <text x="64" y="150" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#e6edf3">Python</text>
 <rect x="340" y="140" width="380" height="8" rx="4" fill="#161b22"/>
 <rect x="340" y="140" width="380" height="8" rx="4" fill="#3572A5"/>
-<text x="776" y="150" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#7d8590">55,5 %</text>
+<text x="776" y="150" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#7d8590">55,3 %</text>
 <circle cx="50" cy="178" r="5" fill="#3178c6"/>
 <text x="64" y="182" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#e6edf3">TypeScript</text>
 <rect x="340" y="172" width="380" height="8" rx="4" fill="#161b22"/>
-<rect x="340" y="172" width="102" height="8" rx="4" fill="#3178c6"/>
-<text x="776" y="182" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#7d8590">15,0 %</text>
+<rect x="340" y="172" width="105" height="8" rx="4" fill="#3178c6"/>
+<text x="776" y="182" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#7d8590">15,3 %</text>
 <circle cx="50" cy="210" r="5" fill="#DA5B0B"/>
 <text x="64" y="214" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#e6edf3">Jupyter Notebook</text>
 <rect x="340" y="204" width="380" height="8" rx="4" fill="#161b22"/>
@@ -32,7 +32,7 @@
 <text x="64" y="246" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#e6edf3">JavaScript</text>
 <rect x="340" y="236" width="380" height="8" rx="4" fill="#161b22"/>
 <rect x="340" y="236" width="81" height="8" rx="4" fill="#f1e05a"/>
-<text x="776" y="246" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#7d8590">11,9 %</text>
+<text x="776" y="246" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#7d8590">11,8 %</text>
 <circle cx="50" cy="274" r="5" fill="#663399"/>
 <text x="64" y="278" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#e6edf3">CSS</text>
 <rect x="340" y="268" width="380" height="8" rx="4" fill="#161b22"/>
